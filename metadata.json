@@ -1,0 +1,6 @@
+{
+  "name": "Svarnam — House of Fine Indian Jewellery",
+  "description": "Timeless 22KT hallmarked gold, uncut polki, jadau, and certified solitaire creations handcrafted by master Indian karigars. Explore collections, live gold rate insights, and private salon consultations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

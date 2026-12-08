@@ -1,0 +1,289 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping Bag — Svarnam Fine Jewellery</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-heritage-green': '#142A26',
+        'antique-gold': '#B3945B',
+        'warm-ivory': '#F4EFE4',
+        'charcoal': '#302B25',
+        'pure-white': '#FFFFFF',
+        'muted-sage': '#A5AA98',
+        'champagne-beige': '#D8C8AA',
+        'soft-taupe': '#B5A99A',
+        'warm-grey': '#89847B',
+        'deep-brown': '#49382E',
+        'success': '#52765C',
+        'error': '#A7443D',
+        'warning': '#AD8445',
+        'info': '#526B83',
+        'light-primary': '#142A26',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1F3430',
+        'light-on-primary-container': '#F4EFE4',
+        'light-secondary': '#F4EFE4',
+        'light-on-secondary': '#302B25',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#302B25',
+        'light-surface-container-low': '#F4EFE4',
+        'light-surface-container': '#EDE6D8',
+        'light-surface-container-high': '#D8C8AA',
+        'light-on-surface-variant': '#5C564F',
+        'light-outline': '#89847B',
+        'light-outline-variant': '#D8C8AA',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-md': '80px',
+        'section-lg': '112px',
+        'page-margin': '20px',
+        'page-margin-desktop': '64px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Cormorant Garamond"', 'sans-serif'],
+        'body': ['"Manrope"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['72px', { lineHeight: '78px', letterSpacing: '-1px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-md': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-md-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '1.2px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '1px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.8px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'micro': '180ms',
+        'hover': '300ms',
+        'section-reveal': '600ms',
+        'editorial': '800ms',
+      },
+      transitionDelay: {
+        'micro': '0ms',
+        'hover': '0ms',
+        'section-reveal': '0ms',
+        'editorial': '0ms',
+      },
+      transitionTimingFunction: {
+        'micro': 'ease-out',
+        'hover': 'cubic-bezier(0.25, 0.1, 0.25, 1)',
+        'section-reveal': 'cubic-bezier(0.2, 0, 0, 1)',
+        'editorial': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="min-h-[1024px] bg-light-surface text-light-on-surface font-body antialiased" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- ANNOUNCEMENT BAR -->
+  <div class="bg-light-primary text-light-on-primary border-b border-antique-gold/30">
+    <div class="max-w-[1320px] mx-auto px-page-margin lg:px-page-margin-desktop py-2.5 flex items-center justify-between gap-4">
+      <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-warm-ivory/90 tracking-widest">
+        Conceptual Brand Showcase · Illustrative Jewellery House Experience
+      </span>
+    </div>
+  </div>
+
+  <!-- GLOBAL HEADER -->
+  <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+    <div class="max-w-[1320px] mx-auto px-page-margin lg:px-page-margin-desktop h-20 flex items-center justify-between gap-6">
+      <button id="mobile-menu-btn" type="button" onclick="openMobileDrawer()" aria-label="Open navigation menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 text-light-on-surface">
+        <span class="material-symbols-outlined text-headline-md" aria-hidden="true">menu</span>
+      </button>
+      <a href="../homepage/Homepage.html" class="flex items-center gap-3">
+        <svg class="w-7 h-7 text-antique-gold shrink-0" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <path d="M16 3L21 12L16 21L11 12L16 3Z" stroke="currentColor" stroke-width="1.25"></path>
+          <path d="M5 17C8.5 14 12.5 14 16 18C19.5 14 23.5 14 27 17C24 23.5 20 27 16 29C12 27 8 23.5 5 17Z" stroke="currentColor" stroke-width="1.25"></path>
+        </svg>
+        <div class="flex flex-col">
+          <span data-design-text-token="title-lg" class="font-display text-title-lg tracking-widest uppercase text-light-on-surface leading-none">Svarnam</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant tracking-wider leading-none mt-1">Fine Jewellery</span>
+        </div>
+      </a>
+
+      <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-7">
+        <a href="../all-jewellery/AllJewellery.html" class="font-label text-label-md uppercase text-light-on-surface hover:text-deep-heritage-green py-2">All Jewellery</a>
+        <a href="../homepage/Homepage.html#collections" class="font-label text-label-md uppercase text-light-on-surface hover:text-deep-heritage-green py-2">Collections</a>
+        <a href="../homepage/Homepage.html#bridal" class="font-label text-label-md uppercase text-light-on-surface hover:text-deep-heritage-green py-2">Wedding</a>
+      </nav>
+
+      <a href="../all-jewellery/AllJewellery.html" class="font-label text-label-md uppercase text-deep-brown border-b border-antique-gold pb-0.5">Continue Exploring</a>
+    </div>
+  </header>
+
+  <main class="max-w-[1320px] mx-auto px-page-margin lg:px-page-margin-desktop py-12">
+    <div class="flex flex-col gap-2 border-b border-light-outline-variant pb-6 mb-10">
+      <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-deep-brown border-l-2 border-antique-gold pl-3">Your Selection</span>
+      <h1 data-design-text-token="display-md" class="font-display text-display-md-mobile lg:text-display-md text-light-on-surface">
+        Shopping Bag
+      </h1>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+      <!-- Left: Bag Items -->
+      <div class="lg:col-span-8 flex flex-col gap-6">
+        <article class="flex flex-col sm:flex-row gap-6 bg-light-surface border border-light-outline-variant rounded-sm p-6">
+          <a href="../product-detail/ProductDetail.html" class="w-32 aspect-[3/4] shrink-0 bg-light-surface-container-low rounded-sm overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAE8PD2a8Gxu-tmNjBLftyGp8NoGlDhO1WHTEtAmIKaEdtBDydqeqapaMIXaYzruL55zeC9qx6EaZdhzOcFcqB5COdwlmrv7l9CUrfSj-3E4Z_U5SA8y3saQFD-7VJyG00EmJL2nr7XO6OCp7he9aBno-FWaB6SV1GamqRMW1Pk0E2km0JlLsYBlgrF-e0J-r4I5DKuhf5PykT4AFaEoBNYqzY4aSs-v5MtZrG0EmH3j4bQX2fbwQ" alt="Kaveri Nakshi Haar" class="w-full h-full object-cover">
+          </a>
+          <div class="flex-1 flex flex-col justify-between gap-4">
+            <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-4">
+              <div>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant">22KT Yellow Gold · Net 44.20g</span>
+                <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface mt-1">Kaveri Nakshi Haar</h2>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant mt-1">Variant: Standard Silk Dori · SV-22K-NH04</p>
+              </div>
+              <span id="item-price" data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface tabular-nums">₹2,85,000</span>
+            </div>
+
+            <div class="flex items-center justify-between border-t border-light-outline-variant pt-4">
+              <div class="inline-flex items-center border border-light-outline-variant rounded-sm">
+                <button type="button" onclick="adjustQty(-1)" aria-label="Decrease quantity" class="w-9 h-9 flex items-center justify-center text-light-on-surface hover:bg-light-surface-container-low">-</button>
+                <span id="item-qty" class="w-10 text-center font-body text-body-sm tabular-nums">1</span>
+                <button type="button" onclick="adjustQty(1)" aria-label="Increase quantity" class="w-9 h-9 flex items-center justify-center text-light-on-surface hover:bg-light-surface-container-low">+</button>
+              </div>
+              <button type="button" class="inline-flex items-center gap-1 font-label text-label-sm uppercase text-light-on-surface-variant hover:text-error">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">delete</span>
+                <span>Remove</span>
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Right: Order Summary -->
+      <aside class="lg:col-span-4 bg-light-surface-container-low border border-light-outline-variant rounded-sm p-8 flex flex-col gap-6">
+        <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface border-b border-light-outline-variant pb-4">
+          Order Summary
+        </h2>
+
+        <div class="flex flex-col gap-3 font-body text-body-sm tabular-nums">
+          <div class="flex items-center justify-between text-light-on-surface-variant">
+            <span>Subtotal (Excl. GST)</span>
+            <span id="summary-subtotal">₹2,76,700</span>
+          </div>
+          <div class="flex items-center justify-between text-light-on-surface-variant">
+            <span>Indicative GST (3%)</span>
+            <span id="summary-gst">₹8,300</span>
+          </div>
+          <div class="flex items-center justify-between text-light-on-surface-variant">
+            <span>Insured Transit Delivery</span>
+            <span class="text-deep-heritage-green font-semibold">Complimentary</span>
+          </div>
+          <div class="border-t border-light-outline-variant pt-4 flex items-center justify-between text-light-on-surface">
+            <span data-design-text-token="title-md" class="font-body text-title-md">Estimated Total</span>
+            <span id="summary-total" data-design-text-token="title-lg" class="font-title text-title-lg">₹2,85,000</span>
+          </div>
+        </div>
+
+        <a href="../checkout/Checkout.html" data-component-id="button-primary-green" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center bg-light-primary text-light-on-primary px-8 py-4 rounded-sm hover:bg-light-primary-container transition-colors duration-hover">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase">Proceed to Checkout</span>
+        </a>
+
+        <p data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant text-center">
+          Illustrative Concept Bag · No Real Payment Processed
+        </p>
+      </aside>
+    </div>
+  </main>
+
+  <script>
+    let qty = 1;
+    const unitTotal = 285000;
+    const unitSub = 276700;
+    const unitGst = 8300;
+    function adjustQty(delta) {
+      qty = Math.max(1, qty + delta);
+      document.getElementById('item-qty').textContent = String(qty);
+      document.getElementById('item-price').textContent = '₹' + (unitTotal * qty).toLocaleString('en-IN');
+      document.getElementById('summary-subtotal').textContent = '₹' + (unitSub * qty).toLocaleString('en-IN');
+      document.getElementById('summary-gst').textContent = '₹' + (unitGst * qty).toLocaleString('en-IN');
+      document.getElementById('summary-total').textContent = '₹' + (unitTotal * qty).toLocaleString('en-IN');
+    }
+    function openMobileDrawer() {
+      document.getElementById('mobile-drawer').classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeMobileDrawer() {
+      document.getElementById('mobile-drawer').classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+  </script>
+
+  <!-- MOBILE NAVIGATION DRAWER -->
+  <div id="mobile-drawer" class="hidden fixed inset-0 z-50 bg-charcoal/60" role="dialog" aria-modal="true" aria-label="Mobile Navigation">
+    <div class="w-80 max-w-[85vw] h-full bg-light-surface text-light-on-surface flex flex-col justify-between p-6 overflow-y-auto">
+      <div class="flex flex-col gap-6">
+        <div class="flex items-center justify-between border-b border-light-outline-variant pb-4">
+          <span class="font-display text-title-lg tracking-widest uppercase">Svarnam</span>
+          <button type="button" onclick="closeMobileDrawer()" aria-label="Close navigation menu" class="w-10 h-10 flex items-center justify-center text-light-on-surface">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">close</span>
+          </button>
+        </div>
+        <nav class="flex flex-col gap-1 font-body text-body-lg">
+          <a href="../homepage/Homepage.html" class="py-3 border-b border-light-outline-variant">Home</a>
+          <a href="../all-jewellery/AllJewellery.html" class="py-3 border-b border-light-outline-variant">All Jewellery</a>
+          <a href="../homepage/Homepage.html#collections" class="py-3 border-b border-light-outline-variant">Collections</a>
+          <a href="../homepage/Homepage.html#bridal" class="py-3 border-b border-light-outline-variant">Wedding &amp; Bridal</a>
+          <a href="../homepage/Homepage.html#heritage" class="py-3 border-b border-light-outline-variant">Our Heritage</a>
+        </nav>
+      </div>
+      <div class="pt-6 border-t border-light-outline-variant">
+        <a href="../checkout/Checkout.html" class="w-full inline-flex items-center justify-center bg-light-primary text-light-on-primary py-3.5 rounded-sm font-label text-label-lg uppercase">
+          Proceed to Checkout
+        </a>
+      </div>
+    </div>
+  </div>
+
+
+</body></html>

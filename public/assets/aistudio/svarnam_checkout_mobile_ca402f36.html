@@ -1,0 +1,173 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout (Mobile) — Svarnam Fine Jewellery</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-heritage-green': '#142A26',
+        'antique-gold': '#B3945B',
+        'warm-ivory': '#F4EFE4',
+        'charcoal': '#302B25',
+        'pure-white': '#FFFFFF',
+        'muted-sage': '#A5AA98',
+        'champagne-beige': '#D8C8AA',
+        'soft-taupe': '#B5A99A',
+        'warm-grey': '#89847B',
+        'deep-brown': '#49382E',
+        'success': '#52765C',
+        'error': '#A7443D',
+        'warning': '#AD8445',
+        'info': '#526B83',
+        'light-primary': '#142A26',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1F3430',
+        'light-on-primary-container': '#F4EFE4',
+        'light-secondary': '#F4EFE4',
+        'light-on-secondary': '#302B25',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#302B25',
+        'light-surface-container-low': '#F4EFE4',
+        'light-surface-container': '#EDE6D8',
+        'light-surface-container-high': '#D8C8AA',
+        'light-on-surface-variant': '#5C564F',
+        'light-outline': '#89847B',
+        'light-outline-variant': '#D8C8AA',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-md': '80px',
+        'section-lg': '112px',
+        'page-margin': '20px',
+        'page-margin-desktop': '64px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Cormorant Garamond"', 'sans-serif'],
+        'body': ['"Manrope"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['72px', { lineHeight: '78px', letterSpacing: '-1px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-md': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-md-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '1.2px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '1px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.8px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'micro': '180ms',
+        'hover': '300ms',
+        'section-reveal': '600ms',
+        'editorial': '800ms',
+      },
+      transitionDelay: {
+        'micro': '0ms',
+        'hover': '0ms',
+        'section-reveal': '0ms',
+        'editorial': '0ms',
+      },
+      transitionTimingFunction: {
+        'micro': 'ease-out',
+        'hover': 'cubic-bezier(0.25, 0.1, 0.25, 1)',
+        'section-reveal': 'cubic-bezier(0.2, 0, 0, 1)',
+        'editorial': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="min-h-[884px] bg-light-surface-container-low text-light-on-surface font-body antialiased pb-10" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+  <!-- MOBILE TASK-FLOW HEADER -->
+  <header class="bg-light-surface border-b border-light-outline-variant">
+    <div class="px-page-margin h-16 flex items-center justify-between gap-2">
+      <a href="../shopping-bag-mobile/ShoppingBagMobile.html" aria-label="Back to Bag" class="w-11 h-11 flex items-center justify-center text-light-on-surface -ml-2">
+        <span class="material-symbols-outlined text-body-lg" aria-hidden="true">arrow_back</span>
+      </a>
+      <span class="font-display text-title-lg tracking-widest uppercase text-light-on-surface">Svarnam</span>
+      <span class="font-label text-label-sm uppercase text-light-on-surface-variant">Checkout</span>
+    </div>
+  </header>
+
+  <main class="px-page-margin py-6 flex flex-col gap-5">
+    <section class="bg-light-surface border border-light-outline-variant rounded-sm p-5 flex flex-col gap-4">
+      <h1 class="font-headline text-headline-md text-light-on-surface">1. Customer Details</h1>
+      <input type="text" placeholder="Full Name" class="w-full bg-light-surface border border-light-outline-variant rounded-sm px-4 py-3 text-body-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-antique-gold">
+      <input type="tel" placeholder="Mobile Number" class="w-full bg-light-surface border border-light-outline-variant rounded-sm px-4 py-3 text-body-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-antique-gold">
+      <input type="email" placeholder="Email Address" class="w-full bg-light-surface border border-light-outline-variant rounded-sm px-4 py-3 text-body-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-antique-gold">
+    </section>
+
+    <section class="bg-light-surface border border-light-outline-variant rounded-sm p-5 flex flex-col gap-4">
+      <h2 class="font-headline text-headline-md text-light-on-surface">2. Delivery</h2>
+      <label class="border border-antique-gold bg-light-surface-container-low rounded-sm p-3.5 flex items-center gap-3">
+        <input type="radio" name="m-del" checked class="text-light-primary">
+        <span class="font-body text-body-sm font-semibold">Insured Home Delivery</span>
+      </label>
+      <label class="border border-light-outline-variant rounded-sm p-3.5 flex items-center gap-3">
+        <input type="radio" name="m-del" class="text-light-primary">
+        <span class="font-body text-body-sm font-semibold">Salon Collection</span>
+      </label>
+      <input type="text" placeholder="Street Address" class="w-full bg-light-surface border border-light-outline-variant rounded-sm px-4 py-3 text-body-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-antique-gold">
+    </section>
+
+    <section class="bg-light-surface border border-light-outline-variant rounded-sm p-5 flex flex-col gap-3 text-body-sm tabular-nums">
+      <h2 class="font-headline text-headline-md text-light-on-surface border-b border-light-outline-variant pb-3">Order Summary</h2>
+      <div class="flex justify-between"><span>Kaveri Nakshi Haar (1)</span><span>₹2,85,000</span></div>
+      <div class="flex justify-between text-light-on-surface-variant"><span>Insured Delivery</span><span class="text-deep-heritage-green font-semibold">Complimentary</span></div>
+      <div class="border-t border-light-outline-variant pt-3 flex justify-between font-semibold"><span>Total Payable</span><span>₹2,85,000</span></div>
+    </section>
+
+    <button type="button" class="w-full bg-light-primary text-light-on-primary py-4 rounded-sm font-label text-label-lg uppercase">
+      Place Concept Order
+    </button>
+  </main>
+
+
+
+</body></html>

@@ -1,0 +1,1024 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Svarnam — House of Fine Indian Jewellery</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-heritage-green': '#142A26',
+        'antique-gold': '#B3945B',
+        'warm-ivory': '#F4EFE4',
+        'charcoal': '#302B25',
+        'pure-white': '#FFFFFF',
+        'muted-sage': '#A5AA98',
+        'champagne-beige': '#D8C8AA',
+        'soft-taupe': '#B5A99A',
+        'warm-grey': '#89847B',
+        'deep-brown': '#49382E',
+        'success': '#52765C',
+        'error': '#A7443D',
+        'warning': '#AD8445',
+        'info': '#526B83',
+        'light-primary': '#142A26',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1F3430',
+        'light-on-primary-container': '#F4EFE4',
+        'light-secondary': '#F4EFE4',
+        'light-on-secondary': '#302B25',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#302B25',
+        'light-surface-container-low': '#F4EFE4',
+        'light-surface-container': '#EDE6D8',
+        'light-surface-container-high': '#D8C8AA',
+        'light-on-surface-variant': '#5C564F',
+        'light-outline': '#89847B',
+        'light-outline-variant': '#D8C8AA',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-md': '80px',
+        'section-lg': '112px',
+        'page-margin': '20px',
+        'page-margin-desktop': '64px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Cormorant Garamond"', 'sans-serif'],
+        'body': ['"Manrope"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['72px', { lineHeight: '78px', letterSpacing: '-1px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-md': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-md-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '1.2px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '1px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.8px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'micro': '180ms',
+        'hover': '300ms',
+        'section-reveal': '600ms',
+        'editorial': '800ms',
+      },
+      transitionDelay: {
+        'micro': '0ms',
+        'hover': '0ms',
+        'section-reveal': '0ms',
+        'editorial': '0ms',
+      },
+      transitionTimingFunction: {
+        'micro': 'ease-out',
+        'hover': 'cubic-bezier(0.25, 0.1, 0.25, 1)',
+        'section-reveal': 'cubic-bezier(0.2, 0, 0, 1)',
+        'editorial': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-[1024px] bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary selection:text-light-on-primary" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- SECTION 1: ANNOUNCEMENT BAR -->
+  <div class="bg-light-primary text-light-on-primary border-b border-antique-gold/30">
+    <div class="max-w-[1320px] mx-auto px-page-margin lg:px-page-margin-desktop py-2.5 flex items-center justify-between gap-4">
+      <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-warm-ivory/90 tracking-widest">
+        Conceptual Brand Showcase · Illustrative Jewellery House Experience
+      </span>
+      <div class="hidden md:flex items-center gap-6">
+        <a href="#gold-exchange" class="font-label text-label-sm uppercase text-champagne-beige hover:text-pure-white transition-colors duration-micro">
+          <span data-design-text-token="label-sm">Gold Exchange Guide</span>
+        </a>
+        <a href="#showroom" class="font-label text-label-sm uppercase text-champagne-beige hover:text-pure-white transition-colors duration-micro">
+          <span data-design-text-token="label-sm">Private Salon Viewing</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION 2: GLOBAL HEADER & MEGA MENU -->
+  <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+    <div class="max-w-[1320px] mx-auto px-page-margin lg:px-page-margin-desktop h-20 flex items-center justify-between gap-6">
+      <!-- Mobile Menu Trigger -->
+      <button id="mobile-menu-btn" type="button" onclick="openMobileDrawer()" aria-label="Open navigation menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 text-light-on-surface">
+        <span class="material-symbols-outlined text-headline-md" aria-hidden="true">menu</span>
+      </button>
+
+      <!-- Brand Logo -->
+      <a href="#" class="flex items-center gap-3 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-antique-gold rounded-sm">
+        <svg class="w-7 h-7 text-antique-gold shrink-0" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <path d="M16 3L21 12L16 21L11 12L16 3Z" stroke="currentColor" stroke-width="1.25"></path>
+          <path d="M5 17C8.5 14 12.5 14 16 18C19.5 14 23.5 14 27 17C24 23.5 20 27 16 29C12 27 8 23.5 5 17Z" stroke="currentColor" stroke-width="1.25"></path>
+        </svg>
+        <div class="flex flex-col">
+          <span data-design-text-token="title-lg" class="font-display text-title-lg tracking-widest uppercase text-light-on-surface leading-none">Svarnam</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant tracking-wider leading-none mt-1">Fine Jewellery</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-7">
+        <button id="mega-menu-trigger" type="button" aria-expanded="false" class="inline-flex items-center gap-1 font-label text-label-md uppercase text-light-on-surface hover:text-deep-heritage-green transition-colors duration-micro py-2">
+          <span data-design-text-token="label-md">All Jewellery</span>
+          <span class="material-symbols-outlined text-body-sm text-deep-brown" aria-hidden="true">expand_more</span>
+        </button>
+        <a href="#metals" class="font-label text-label-md uppercase text-light-on-surface hover:text-deep-heritage-green transition-colors duration-micro py-2">
+          <span data-design-text-token="label-md">Gold</span>
+        </a>
+        <a href="#metals" class="font-label text-label-md uppercase text-light-on-surface hover:text-deep-heritage-green transition-colors duration-micro py-2">
+          <span data-design-text-token="label-md">Diamond</span>
+        </a>
+        <a href="#metals" class="font-label text-label-md uppercase text-light-on-surface hover:text-deep-heritage-green transition-colors duration-micro py-2">
+          <span data-design-text-token="label-md">Platinum</span>
+        </a>
+        <a href="#metals" class="font-label text-label-md uppercase text-light-on-surface hover:text-deep-heritage-green transition-colors duration-micro py-2">
+          <span data-design-text-token="label-md">Silver</span>
+        </a>
+        <a href="#collections" class="font-label text-label-md uppercase text-light-on-surface hover:text-deep-heritage-green transition-colors duration-micro py-2">
+          <span data-design-text-token="label-md">Collections</span>
+        </a>
+        <a href="#bridal" class="font-label text-label-md uppercase text-light-on-surface hover:text-deep-heritage-green transition-colors duration-micro py-2">
+          <span data-design-text-token="label-md">Wedding</span>
+        </a>
+        <a href="#heritage" class="font-label text-label-md uppercase text-light-on-surface hover:text-deep-heritage-green transition-colors duration-micro py-2">
+          <span data-design-text-token="label-md">Our Heritage</span>
+        </a>
+      </nav>
+
+      <!-- Utility Actions -->
+      <div class="flex items-center gap-2">
+        <button type="button" aria-label="Search jewellery" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-micro">
+          <span class="material-symbols-outlined text-body-lg" aria-hidden="true">search</span>
+        </button>
+        <button type="button" aria-label="Customer account" class="hidden sm:inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-micro">
+          <span class="material-symbols-outlined text-body-lg" aria-hidden="true">person</span>
+        </button>
+        <button type="button" aria-label="Wishlist" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-micro relative">
+          <span class="material-symbols-outlined text-body-lg" aria-hidden="true">favorite</span>
+          <span id="wishlist-count" class="absolute top-1.5 right-1.5 w-4 h-4 rounded-full bg-deep-brown text-pure-white font-label text-label-sm flex items-center justify-center tabular-nums">2</span>
+        </button>
+        <button type="button" aria-label="Shopping bag" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-micro relative">
+          <span class="material-symbols-outlined text-body-lg" aria-hidden="true">shopping_bag</span>
+          <span class="absolute top-1.5 right-1.5 w-4 h-4 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm flex items-center justify-center tabular-nums">1</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Desktop Mega Menu Panel -->
+    <div id="mega-menu-panel" class="hidden border-t border-light-outline-variant bg-light-surface">
+      <div class="max-w-[1320px] mx-auto px-page-margin-desktop py-10 grid grid-cols-12 gap-8">
+        <div class="col-span-2 flex flex-col gap-3">
+          <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-deep-brown border-b border-antique-gold pb-1">By Category</span>
+          <ul class="flex flex-col gap-2 font-body text-body-sm text-light-on-surface">
+            <li><a href="#categories" class="hover:text-deep-heritage-green">Necklaces &amp; Haars</a></li>
+            <li><a href="#categories" class="hover:text-deep-heritage-green">Earrings &amp; Jhumkas</a></li>
+            <li><a href="#categories" class="hover:text-deep-heritage-green">Rings &amp; Solitaires</a></li>
+            <li><a href="#categories" class="hover:text-deep-heritage-green">Bangles &amp; Kadas</a></li>
+            <li><a href="#categories" class="hover:text-deep-heritage-green">Mangalsutras</a></li>
+          </ul>
+        </div>
+        <div class="col-span-2 flex flex-col gap-3">
+          <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-deep-brown border-b border-antique-gold pb-1">By Metal</span>
+          <ul class="flex flex-col gap-2 font-body text-body-sm text-light-on-surface">
+            <li><a href="#metals" class="hover:text-deep-heritage-green">22KT Heritage Gold</a></li>
+            <li><a href="#metals" class="hover:text-deep-heritage-green">18KT Fine Gold</a></li>
+            <li><a href="#metals" class="hover:text-deep-heritage-green">Natural Diamonds</a></li>
+            <li><a href="#metals" class="hover:text-deep-heritage-green">Platinum</a></li>
+            <li><a href="#metals" class="hover:text-deep-heritage-green">Gemstone &amp; Polki</a></li>
+          </ul>
+        </div>
+        <div class="col-span-2 flex flex-col gap-3">
+          <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-deep-brown border-b border-antique-gold pb-1">By Occasion</span>
+          <ul class="flex flex-col gap-2 font-body text-body-sm text-light-on-surface">
+            <li><a href="#bridal" class="hover:text-deep-heritage-green">Indian Bridal</a></li>
+            <li><a href="#collections" class="hover:text-deep-heritage-green">Festive Heirloom</a></li>
+            <li><a href="#featured" class="hover:text-deep-heritage-green">Everyday Fine</a></li>
+            <li><a href="#gifting" class="hover:text-deep-heritage-green">Milestone Gifting</a></li>
+          </ul>
+        </div>
+        <div class="col-span-2 flex flex-col gap-3">
+          <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-deep-brown border-b border-antique-gold pb-1">By Price</span>
+          <ul class="flex flex-col gap-2 font-body text-body-sm text-light-on-surface tabular-nums">
+            <li><a href="#price" class="hover:text-deep-heritage-green">Under ₹50,000</a></li>
+            <li><a href="#price" class="hover:text-deep-heritage-green">₹50,000 – ₹1,50,000</a></li>
+            <li><a href="#price" class="hover:text-deep-heritage-green">₹1,50,000 – ₹5,00,000</a></li>
+            <li><a href="#price" class="hover:text-deep-heritage-green">Bridal &amp; Above</a></li>
+          </ul>
+        </div>
+        <div class="col-span-4 grid grid-cols-2 gap-4 border-l border-light-outline-variant pl-8">
+          <div class="flex flex-col justify-between">
+            <div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-deep-brown">Featured Campaign</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface mt-1">Virasat Bridal 2026</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant mt-2">Handcrafted polki and nakshi heirloom sets.</p>
+            </div>
+            <a href="#bridal" class="font-label text-label-md uppercase text-light-on-surface border-b border-antique-gold pb-0.5 w-fit mt-4">Explore Bridal</a>
+          </div>
+          <div class="aspect-[3/4] overflow-hidden rounded-sm bg-light-surface-container-low">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDQuBQvQ8Qogthgbk5ZwTcVieBqHescbhl7pBe4tXQiLM7cn-GKENTNlEjYbQ8CBI5ItXBZNzIfaqeLoSw_QfwNKZZTpKQw3ATDlntZQsnmvLOWQ7D6GeuEDMYNq0cEuhrQgGqDLr6_UcpPdIBwI9NH2A5tSzd3JQj9xHQm4w4wTyJAEFn5Nx28IMBQSlEYcLkf5mO_z9zqiDB-9CcdY65o28xEa1jOPDsubNWZ0AFcoNhWjYO7ljRf2SYt" alt="Virasat Bridal campaign portrait" class="w-full h-full object-cover">
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- SECTION 3: CINEMATIC HERO -->
+    <section class="relative bg-light-primary text-light-on-primary overflow-hidden">
+      <div class="relative min-h-[640px] lg:min-h-[720px] flex items-center">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAz8s3Dv-DCv9IkHHrFmU4HZ313wciokcytKi11SwQHyIroBsEunLOeBx7e_BpB-ejqbkOdZUgCiuA7zirLJIpg3vKP4YW5xJj_7385AacqKPgQ3PJGppvrf_9ikNViHG6d_2zmCWyvFHjWMhSIM22Gib9RqmlFZuaGS-OqtML5ZyuQgX86fyUgIOa6DeqdV8JJjJNPn5Yb55bDOFtG-QuHssHsWImSa-JCP1K338jOClZG5M8yIA" alt="Svarnam heritage polki and emerald choker campaign" class="absolute inset-0 w-full h-full object-cover object-center">
+        <div class="absolute inset-0 bg-gradient-to-r from-deep-heritage-green/90 via-deep-heritage-green/55 to-transparent"></div>
+
+        <div class="relative z-10 max-w-[1320px] mx-auto w-full px-page-margin lg:px-page-margin-desktop py-section-md">
+          <div class="max-w-xl flex flex-col items-start gap-6">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-champagne-beige tracking-widest">
+              The Heritage Atelier
+            </span>
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-pure-white text-balance">
+              Timeless Beauty. A Legacy Beyond Generations.
+            </h1>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-warm-ivory/90 text-pretty max-w-md">
+              Discover exceptional creations inspired by heritage, artistry and the moments that matter.
+            </p>
+            <div class="flex flex-wrap items-center gap-6 pt-2">
+              <!-- COMPONENT: button-primary -->
+              <a href="#collections" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center bg-warm-ivory text-charcoal px-8 py-3.5 rounded-sm border border-warm-ivory hover:bg-champagne-beige transition-colors duration-hover ease-hover">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase">Explore Collections</span>
+              </a>
+              <a href="#showroom" class="inline-flex items-center gap-2 text-pure-white border-b border-antique-gold pb-1 hover:text-champagne-beige transition-colors duration-micro">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase">Book Private Viewing</span>
+                <span class="material-symbols-outlined text-body-md text-antique-gold" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: BRAND INTRODUCTION -->
+    <section class="bg-light-surface py-section-sm lg:py-section-lg border-b border-light-outline-variant">
+      <div class="max-w-[1320px] mx-auto px-page-margin lg:px-page-margin-desktop grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-6 flex flex-col gap-6">
+          <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-deep-brown border-l-2 border-antique-gold pl-3">
+            The House of Svarnam · Concept Identity
+          </span>
+          <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile lg:text-display-md text-light-on-surface text-balance">
+            Where Quiet Craftsmanship Meets Living Heritage
+          </h2>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose">
+            Conceived as a distinguished Indian jewellery house, Svarnam brings together temple goldsmithing, uncut polki artistry, and contemporary fine-diamond silhouettes. Every piece is designed to feel both intimately personal and enduringly ceremonial.
+          </p>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 pt-4 border-t border-light-outline-variant">
+            <div>
+              <span data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface block">3 Generations</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant">Concept Story</span>
+            </div>
+            <div>
+              <span data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface block">22KT &amp; 18KT</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant">Fine Karatage</span>
+            </div>
+            <div>
+              <span data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface block">100% Clear</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant">Weight Details</span>
+            </div>
+          </div>
+        </div>
+        <div class="lg:col-span-5 lg:col-start-8">
+          <div class="aspect-[3/4] overflow-hidden rounded-sm border border-light-outline-variant bg-light-surface-container-low">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCXq172nOn48MNAvc1ocwz9iftqtc4A4LC0a9K2roiLmk8ta3zSbjjchZoHkT82coq_G4FAIcCxpwgtgP-BGFqfBtM2h2qvPVH1LUklRfLdjfZOM6cDTKb3CdMj7v04bvjwKZ2RqBujIX2jCdberKVM4roKeUpr8MPlkesH7NXz6rf5TSnIBwxsUvTtQEXR_wbhR9jV95H_gG3ozfBjYggt54-z8y-K5kRg539JL-TiliduGrUx5irBQ-pDFnI" alt="Handcrafted 22KT gold bangles and polki earrings on travertine" class="w-full h-full object-cover">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: EXPLORE JEWELLERY CATEGORIES -->
+    <section id="categories" class="bg-light-surface-container-low py-section-sm lg:py-section-lg">
+      <div class="max-w-[1320px] mx-auto px-page-margin lg:px-page-margin-desktop flex flex-col gap-12">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+          <div class="flex flex-col gap-3">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-deep-brown border-l-2 border-antique-gold pl-3">Curated Forms</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">
+              Explore Jewellery Categories
+            </h2>
+          </div>
+          <a href="#featured" class="inline-flex items-center gap-2 font-label text-label-md uppercase text-light-on-surface border-b border-antique-gold pb-1 w-fit">
+            <span data-design-text-token="label-md">View All Jewellery</span>
+            <span class="material-symbols-outlined text-body-md text-deep-brown" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+        <!-- Top 4 Visual Editorial Category Cards -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
+          <a href="#featured" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col bg-light-surface border border-light-outline-variant rounded-sm overflow-hidden hover:border-antique-gold transition-colors duration-hover">
+            <div class="aspect-[3/4] overflow-hidden bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAE8PD2a8Gxu-tmNjBLftyGp8NoGlDhO1WHTEtAmIKaEdtBDydqeqapaMIXaYzruL55zeC9qx6EaZdhzOcFcqB5COdwlmrv7l9CUrfSj-3E4Z_U5SA8y3saQFD-7VJyG00EmJL2nr7XO6OCp7he9aBno-FWaB6SV1GamqRMW1Pk0E2km0JlLsYBlgrF-e0J-r4I5DKuhf5PykT4AFaEoBNYqzY4aSs-v5MtZrG0EmH3j4bQX2fbwQ" alt="Heritage gold necklaces" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-editorial">
+            </div>
+            <div class="p-4 flex items-center justify-between border-t border-light-outline-variant">
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Necklaces</h3>
+              <span class="material-symbols-outlined text-body-md text-deep-brown group-hover:translate-x-1 transition-transform duration-micro" aria-hidden="true">arrow_forward</span>
+            </div>
+          </a>
+
+          <a href="#featured" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col bg-light-surface border border-light-outline-variant rounded-sm overflow-hidden hover:border-antique-gold transition-colors duration-hover">
+            <div class="aspect-[3/4] overflow-hidden bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCbQG6TDNgdwZE9HUGy4nToBh4njunsiWQ0prElwC9erXbNuyZ_5VPXoBuAYZJDtLlooigYt3gpvp2GETzUPYx0z1tg3oNZgEcA_LvaIffcz1vjZe_AGyS5_4uMUu9LIrf39mU449sMUrSJRsdLZnZSZ03en-ray4DZHKaWUkqxJh3ZD8XhuFP5VDxVA9OIJRrIy-HJLEsYTTwZYNGIWT60K9epPqM7hTDKlAy3uP0rcAQKgbj0" alt="Handcrafted gold jhumka earrings" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-editorial">
+            </div>
+            <div class="p-4 flex items-center justify-between border-t border-light-outline-variant">
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Earrings</h3>
+              <span class="material-symbols-outlined text-body-md text-deep-brown group-hover:translate-x-1 transition-transform duration-micro" aria-hidden="true">arrow_forward</span>
+            </div>
+          </a>
+
+          <a href="#featured" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col bg-light-surface border border-light-outline-variant rounded-sm overflow-hidden hover:border-antique-gold transition-colors duration-hover">
+            <div class="aspect-[3/4] overflow-hidden bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCEnmZm6JMuLQqAjc4VmwH4DwVIk8wgJPHcBERsUXwKZdOs6v8HSigL_W5cMvHZt6iZuXMuBpTLLI226KNOtqqGps-gxgEz2ygqwZplGYlztHmwR2FvSD9v4gR4N5xnLg8wnok1x-R8U7-6Ofq2Xr1Vi18W85vkQoBeww-3UBb1Az-3HJE1V6W8X245HNJYRJ__yh0WM6hHoGDrsUrjYbahqaN2R0sHXkcBp0Wv_SZ57_A" alt="Diamond and gold rings" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-editorial">
+            </div>
+            <div class="p-4 flex items-center justify-between border-t border-light-outline-variant">
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Rings</h3>
+              <span class="material-symbols-outlined text-body-md text-deep-brown group-hover:translate-x-1 transition-transform duration-micro" aria-hidden="true">arrow_forward</span>
+            </div>
+          </a>
+
+          <a href="#featured" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col bg-light-surface border border-light-outline-variant rounded-sm overflow-hidden hover:border-antique-gold transition-colors duration-hover">
+            <div class="aspect-[3/4] overflow-hidden bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAYT6D_01jOtOUg80qRb-XL_yGh4qdxyuGa0iAzcc6QmUMv1Fbc5gkI0dfkwl-SwdjLn93LYzXHn_Zc5SAgAQOtD9PYNcm_QY51V9pfQDmY4MZRj3ua58YbA3hplbUsmBcNcM9G4_wHdEnSHolrj6MHrbvONA_AaAomYAj6roL-xmqXUFUjdDCbQ6iPNBRfvCSSmFlvv_zL9PBtYs8AivHfjKodZBBvuNg3QQsz8FIqBUj8lHM" alt="22KT gold kada bangles" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-editorial">
+            </div>
+            <div class="p-4 flex items-center justify-between border-t border-light-outline-variant">
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Bangles</h3>
+              <span class="material-symbols-outlined text-body-md text-deep-brown group-hover:translate-x-1 transition-transform duration-micro" aria-hidden="true">arrow_forward</span>
+            </div>
+          </a>
+        </div>
+
+        <!-- Secondary 4 Categories (Clean Architectural Links) -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <a href="#featured" class="group bg-light-surface border border-light-outline-variant rounded-sm px-6 py-5 flex items-center justify-between hover:border-antique-gold transition-colors duration-micro">
+            <div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Bracelets</h3>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant">Daily &amp; Tennis</span>
+            </div>
+            <span class="material-symbols-outlined text-body-md text-deep-brown group-hover:translate-x-1 transition-transform duration-micro" aria-hidden="true">arrow_forward</span>
+          </a>
+          <a href="#featured" class="group bg-light-surface border border-light-outline-variant rounded-sm px-6 py-5 flex items-center justify-between hover:border-antique-gold transition-colors duration-micro">
+            <div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Pendants</h3>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant">Solitaire &amp; Motif</span>
+            </div>
+            <span class="material-symbols-outlined text-body-md text-deep-brown group-hover:translate-x-1 transition-transform duration-micro" aria-hidden="true">arrow_forward</span>
+          </a>
+          <a href="#featured" class="group bg-light-surface border border-light-outline-variant rounded-sm px-6 py-5 flex items-center justify-between hover:border-antique-gold transition-colors duration-micro">
+            <div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Mangalsutra</h3>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant">Sacred &amp; Modern</span>
+            </div>
+            <span class="material-symbols-outlined text-body-md text-deep-brown group-hover:translate-x-1 transition-transform duration-micro" aria-hidden="true">arrow_forward</span>
+          </a>
+          <a href="#featured" class="group bg-light-surface border border-light-outline-variant rounded-sm px-6 py-5 flex items-center justify-between hover:border-antique-gold transition-colors duration-micro">
+            <div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Chains</h3>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant">22KT Handwoven</span>
+            </div>
+            <span class="material-symbols-outlined text-body-md text-deep-brown group-hover:translate-x-1 transition-transform duration-micro" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: SIGNATURE COLLECTIONS & SHOP BY METAL / PRICE -->
+    <section id="collections" class="bg-light-surface py-section-sm lg:py-section-lg border-b border-light-outline-variant">
+      <div class="max-w-[1320px] mx-auto px-page-margin lg:px-page-margin-desktop flex flex-col gap-16">
+        <!-- Signature Collections Asymmetrical Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+          <div class="lg:col-span-5 flex flex-col gap-4">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-deep-brown border-l-2 border-antique-gold pl-3">Signature Collections</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">
+              Four Distinct Expressions of Indian Craft
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Each collection draws from regional architecture, royal textiles, and quiet modern geometry.
+            </p>
+          </div>
+          <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <article class="border-t border-antique-gold pt-5 flex flex-col gap-2">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant">01 · Uncut Polki</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Virasat Royal</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Syndicate uncut diamonds set in 22KT kundan foil with reverse meenakari enamelling.</p>
+            </article>
+            <article class="border-t border-antique-gold pt-5 flex flex-col gap-2">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant">02 · Temple Gold</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Kaveri Nakshi</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Deep-relief repoussé goldwork inspired by South Indian temple colonnades.</p>
+            </article>
+            <article class="border-t border-antique-gold pt-5 flex flex-col gap-2">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant">03 · Fine Diamonds</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Noor Solitaire</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Architectural 18KT gold and platinum settings engineered for maximum light return.</p>
+            </article>
+            <article class="border-t border-antique-gold pt-5 flex flex-col gap-2">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant">04 · Contemporary</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Ruhani Everyday</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Featherlight 14KT and 18KT gold forms designed for effortless daily wear.</p>
+            </article>
+          </div>
+        </div>
+
+        <!-- SECTION 7 & 8: SHOP BY METAL & SHOP BY PRICE -->
+        <div id="metals" class="flex flex-col gap-8 pt-8 border-t border-light-outline-variant">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Shop by Metal</h3>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant">Select a medium to explore</span>
+          </div>
+          <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
+            <a href="#featured" class="bg-light-surface-container-low border border-light-outline-variant hover:border-antique-gold rounded-sm p-5 flex flex-col gap-2 transition-colors duration-micro">
+              <span class="w-4 h-4 rounded-full bg-antique-gold border border-deep-brown/20"></span>
+              <span data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">Gold</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">14KT · 18KT · 22KT</span>
+            </a>
+            <a href="#featured" class="bg-light-surface-container-low border border-light-outline-variant hover:border-antique-gold rounded-sm p-5 flex flex-col gap-2 transition-colors duration-micro">
+              <span class="w-4 h-4 rounded-full bg-pure-white border border-warm-grey"></span>
+              <span data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">Diamond</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Natural &amp; Solitaire</span>
+            </a>
+            <a href="#featured" class="bg-light-surface-container-low border border-light-outline-variant hover:border-antique-gold rounded-sm p-5 flex flex-col gap-2 transition-colors duration-micro">
+              <span class="w-4 h-4 rounded-full bg-soft-taupe border border-charcoal/20"></span>
+              <span data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">Platinum</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">950 Pure Bands</span>
+            </a>
+            <a href="#featured" class="bg-light-surface-container-low border border-light-outline-variant hover:border-antique-gold rounded-sm p-5 flex flex-col gap-2 transition-colors duration-micro">
+              <span class="w-4 h-4 rounded-full bg-muted-sage/50 border border-warm-grey"></span>
+              <span data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">Silver</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">925 Sterling &amp; Ritual</span>
+            </a>
+            <a href="#featured" class="bg-light-surface-container-low border border-light-outline-variant hover:border-antique-gold rounded-sm p-5 flex flex-col gap-2 transition-colors duration-micro col-span-2 sm:col-span-1">
+              <span class="w-4 h-4 rounded-full bg-deep-heritage-green border border-antique-gold"></span>
+              <span data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">Gemstone</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Emerald &amp; Ruby</span>
+            </a>
+          </div>
+
+          <div id="price" class="flex flex-wrap items-center justify-between gap-4 pt-4">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-on-surface-variant">Discover by Price</span>
+            <div class="flex flex-wrap items-center gap-3 tabular-nums">
+              <a href="#featured" class="px-4 py-2 rounded-sm border border-light-outline-variant bg-light-surface hover:border-antique-gold font-body text-body-sm text-light-on-surface transition-colors duration-micro">Under ₹50,000</a>
+              <a href="#featured" class="px-4 py-2 rounded-sm border border-light-outline-variant bg-light-surface hover:border-antique-gold font-body text-body-sm text-light-on-surface transition-colors duration-micro">₹50,000 – ₹1,50,000</a>
+              <a href="#featured" class="px-4 py-2 rounded-sm border border-light-outline-variant bg-light-surface hover:border-antique-gold font-body text-body-sm text-light-on-surface transition-colors duration-micro">₹1,50,000 – ₹5,00,000</a>
+              <a href="#bridal" class="px-4 py-2 rounded-sm border border-light-outline-variant bg-light-surface hover:border-antique-gold font-body text-body-sm text-light-on-surface transition-colors duration-micro">Bridal &amp; Heirloom</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 9 & 10: OUR HERITAGE & CRAFTSMANSHIP (DEEP HERITAGE GREEN BAND) -->
+    <section id="heritage" class="bg-light-primary text-light-on-primary py-section-sm lg:py-section-lg">
+      <div class="max-w-[1320px] mx-auto px-page-margin lg:px-page-margin-desktop flex flex-col gap-16">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-end">
+          <div class="lg:col-span-7 flex flex-col gap-4">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-champagne-beige">
+              Our Heritage · Illustrative Concept Narrative
+            </span>
+            <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile lg:text-display-md text-pure-white text-balance">
+              Rooted in Tradition. Inspired by Tomorrow.
+            </h2>
+          </div>
+          <p data-design-text-token="body-md" class="lg:col-span-5 font-body text-body-md text-warm-ivory/85 text-pretty">
+            This conceptual timeline illustrates how a multi-generational Indian jewellery house evolves from a family karigar workshop into a contemporary design institution.
+          </p>
+        </div>
+
+        <!-- 3-Generation Concept Timeline -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 border-t border-antique-gold/40 pt-8">
+          <div class="flex flex-col gap-2">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-champagne-beige tabular-nums">Chapter I · Founding Era (Concept)</span>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-pure-white">The First Goldsmith Bench</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-warm-ivory/80">Bespoke 22KT bridal commissions crafted by hand for local families with transparent gold accounting.</p>
+          </div>
+          <div class="flex flex-col gap-2">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-champagne-beige tabular-nums">Chapter II · Expansion Era (Concept)</span>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-pure-white">Regional Craft Guilds</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-warm-ivory/80">Bringing together Jaipur kundan artisans, Tamil nakshi sculptors, and Mumbai diamond setters under one atelier.</p>
+          </div>
+          <div class="flex flex-col gap-2">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-champagne-beige tabular-nums">Chapter III · Modern Atelier (Concept)</span>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-pure-white">Contemporary Luxury House</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-warm-ivory/80">Uniting archival silhouettes with modern ergonomics, digital clarity, and private salon hospitality.</p>
+          </div>
+        </div>
+
+        <!-- Craftsmanship Feature -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center bg-light-primary-container border border-antique-gold/30 rounded-sm overflow-hidden">
+          <div class="lg:col-span-7 aspect-video overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCkYqXy6ewJorzC2WvGtNJ64QbteCOlZyJIy21Ct0CQ3H8ZLx-iFWNc3A-KdEz0i3iAqqEHP_A0akBozinpZRNyHNApCHyu6d_ernZ93VHxDvPwhw5zluJnvjq4sZwNUqSTr8L-8DAJ4lyuqTfwehJd_D9G4uYhkvHIHASr9Wyh80gL1rMIooAHNZR5Lz8Foy6IebOqzpa1l4w56OzJAf71vRfeASURkTzK7QwIXdFiCFVe-HKqYzJZZYw_SKjEJg" alt="Master Indian karigar crafting gold filigree by hand" class="w-full h-full object-cover">
+          </div>
+          <div class="lg:col-span-5 p-8 lg:p-10 flex flex-col gap-5">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-champagne-beige">The Karigar Atelier</span>
+            <h3 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-pure-white">
+              Two Hundred Hours of Handcraft
+            </h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-warm-ivory/85 text-pretty">
+              From hand-drawn gouache sketches to wax carving, jadau foil setting, and silk-thread finishing, every heirloom passes through specialist hands.
+            </p>
+            <a href="#assurance" class="inline-flex items-center gap-2 font-label text-label-lg uppercase text-warm-ivory border-b border-antique-gold pb-1 w-fit mt-2 hover:text-champagne-beige">
+              <span data-design-text-token="label-lg">Explore Craftsmanship</span>
+              <span class="material-symbols-outlined text-body-md text-antique-gold" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 11: BRIDAL COLLECTION -->
+    <section id="bridal" class="bg-light-surface-container-low py-section-sm lg:py-section-lg border-b border-light-outline-variant">
+      <div class="max-w-[1320px] mx-auto px-page-margin lg:px-page-margin-desktop grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-5">
+          <div class="aspect-[3/4] overflow-hidden rounded-sm border border-light-outline-variant">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDQuBQvQ8Qogthgbk5ZwTcVieBqHescbhl7pBe4tXQiLM7cn-GKENTNlEjYbQ8CBI5ItXBZNzIfaqeLoSw_QfwNKZZTpKQw3ATDlntZQsnmvLOWQ7D6GeuEDMYNq0cEuhrQgGqDLr6_UcpPdIBwI9NH2A5tSzd3JQj9xHQm4w4wTyJAEFn5Nx28IMBQSlEYcLkf5mO_z9zqiDB-9CcdY65o28xEa1jOPDsubNWZ0AFcoNhWjYO7ljRf2SYt" alt="Indian bride wearing layered gold and kundan bridal jewellery" class="w-full h-full object-cover">
+          </div>
+        </div>
+        <div class="lg:col-span-7 flex flex-col gap-6">
+          <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-deep-brown border-l-2 border-antique-gold pl-3">The Bridal Salon</span>
+          <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile lg:text-display-md text-light-on-surface text-balance">
+            Adornments for Every Sacred Tradition
+          </h2>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose">
+            Curated bridal trousseaus tailored to India’s regional wedding customs—designed to layer gracefully from mehendi to pheras.
+          </p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+            <div class="bg-light-surface border border-light-outline-variant rounded-sm p-5">
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Gujarati &amp; Rajasthani</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant mt-1">Polki chokers, jadau rani haars, and borla maang tikkas.</p>
+            </div>
+            <div class="bg-light-surface border border-light-outline-variant rounded-sm p-5">
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">South Indian</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant mt-1">Kasumala coin necklaces, temple oddiyanam, and jhumkas.</p>
+            </div>
+            <div class="bg-light-surface border border-light-outline-variant rounded-sm p-5">
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Maharashtrian</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant mt-1">Thushi chokers, kolhapuri saaj, and pearl-set naths.</p>
+            </div>
+            <div class="bg-light-surface border border-light-outline-variant rounded-sm p-5">
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Contemporary Bridal</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant mt-1">Convertible diamond collars and cocktail reception suites.</p>
+            </div>
+          </div>
+          <div class="pt-2">
+            <!-- COMPONENT: button-with-icon -->
+            <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-2.5 bg-light-primary text-light-on-primary px-7 py-3.5 rounded-sm hover:bg-light-primary-container transition-colors duration-hover ease-hover">
+              <span class="material-symbols-outlined text-body-lg text-antique-gold" aria-hidden="true">calendar_today</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase">Book Bridal Consultation</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 12: FEATURED PRODUCTS GRID -->
+    <section id="featured" class="bg-light-surface py-section-sm lg:py-section-lg border-b border-light-outline-variant">
+      <div class="max-w-[1320px] mx-auto px-page-margin lg:px-page-margin-desktop flex flex-col gap-10">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+          <div>
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-deep-brown border-l-2 border-antique-gold pl-3">Curated Selection</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface mt-2">
+              Featured Creations
+            </h2>
+          </div>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant">
+            Prices shown are indicative concept placeholders
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
+          <!-- Product 1 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="group flex flex-col bg-light-surface border border-light-outline-variant rounded-sm overflow-hidden">
+            <div class="relative aspect-[3/4] bg-light-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAE8PD2a8Gxu-tmNjBLftyGp8NoGlDhO1WHTEtAmIKaEdtBDydqeqapaMIXaYzruL55zeC9qx6EaZdhzOcFcqB5COdwlmrv7l9CUrfSj-3E4Z_U5SA8y3saQFD-7VJyG00EmJL2nr7XO6OCp7he9aBno-FWaB6SV1GamqRMW1Pk0E2km0JlLsYBlgrF-e0J-r4I5DKuhf5PykT4AFaEoBNYqzY4aSs-v5MtZrG0EmH3j4bQX2fbwQ" alt="Kaveri Nakshi Haar" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-editorial">
+              <button type="button" onclick="toggleWishlist(this)" aria-label="Toggle wishlist for Kaveri Nakshi Haar" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-light-surface/90 text-light-on-surface flex items-center justify-center border border-light-outline-variant hover:border-antique-gold transition-colors duration-micro">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">favorite</span>
+              </button>
+            </div>
+            <div class="p-4 flex flex-col gap-1.5 flex-1 justify-between">
+              <div>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant">Necklaces · 22KT Gold</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface mt-0.5">Kaveri Nakshi Haar</h3>
+              </div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums pt-2">Indicative ₹2,85,000</p>
+            </div>
+          </article>
+
+          <!-- Product 2 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="group flex flex-col bg-light-surface border border-light-outline-variant rounded-sm overflow-hidden">
+            <div class="relative aspect-[3/4] bg-light-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCbQG6TDNgdwZE9HUGy4nToBh4njunsiWQ0prElwC9erXbNuyZ_5VPXoBuAYZJDtLlooigYt3gpvp2GETzUPYx0z1tg3oNZgEcA_LvaIffcz1vjZe_AGyS5_4uMUu9LIrf39mU449sMUrSJRsdLZnZSZ03en-ray4DZHKaWUkqxJh3ZD8XhuFP5VDxVA9OIJRrIy-HJLEsYTTwZYNGIWT60K9epPqM7hTDKlAy3uP0rcAQKgbj0" alt="Zaveri Emerald Jhumkas" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-editorial">
+              <button type="button" onclick="toggleWishlist(this)" aria-label="Toggle wishlist for Zaveri Emerald Jhumkas" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-light-surface/90 text-deep-brown flex items-center justify-center border border-antique-gold transition-colors duration-micro">
+                <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">favorite</span>
+              </button>
+            </div>
+            <div class="p-4 flex flex-col gap-1.5 flex-1 justify-between">
+              <div>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant">Earrings · 22KT Gold</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface mt-0.5">Zaveri Emerald Jhumkas</h3>
+              </div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums pt-2">Indicative ₹1,18,500</p>
+            </div>
+          </article>
+
+          <!-- Product 3 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="group flex flex-col bg-light-surface border border-light-outline-variant rounded-sm overflow-hidden">
+            <div class="relative aspect-[3/4] bg-light-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCEnmZm6JMuLQqAjc4VmwH4DwVIk8wgJPHcBERsUXwKZdOs6v8HSigL_W5cMvHZt6iZuXMuBpTLLI226KNOtqqGps-gxgEz2ygqwZplGYlztHmwR2FvSD9v4gR4N5xnLg8wnok1x-R8U7-6Ofq2Xr1Vi18W85vkQoBeww-3UBb1Az-3HJE1V6W8X245HNJYRJ__yh0WM6hHoGDrsUrjYbahqaN2R0sHXkcBp0Wv_SZ57_A" alt="Noor Solitaire Ring" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-editorial">
+              <button type="button" onclick="toggleWishlist(this)" aria-label="Toggle wishlist for Noor Solitaire Ring" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-light-surface/90 text-light-on-surface flex items-center justify-center border border-light-outline-variant hover:border-antique-gold transition-colors duration-micro">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">favorite</span>
+              </button>
+            </div>
+            <div class="p-4 flex flex-col gap-1.5 flex-1 justify-between">
+              <div>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant">Rings · 18KT &amp; Diamond</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface mt-0.5">Noor Solitaire Ring</h3>
+              </div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums pt-2">Indicative ₹1,92,000</p>
+            </div>
+          </article>
+
+          <!-- Product 4 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="group flex flex-col bg-light-surface border border-light-outline-variant rounded-sm overflow-hidden">
+            <div class="relative aspect-[3/4] bg-light-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAYT6D_01jOtOUg80qRb-XL_yGh4qdxyuGa0iAzcc6QmUMv1Fbc5gkI0dfkwl-SwdjLn93LYzXHn_Zc5SAgAQOtD9PYNcm_QY51V9pfQDmY4MZRj3ua58YbA3hplbUsmBcNcM9G4_wHdEnSHolrj6MHrbvONA_AaAomYAj6roL-xmqXUFUjdDCbQ6iPNBRfvCSSmFlvv_zL9PBtYs8AivHfjKodZBBvuNg3QQsz8FIqBUj8lHM" alt="Surya Carved Kada Pair" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-editorial">
+              <button type="button" onclick="toggleWishlist(this)" aria-label="Toggle wishlist for Surya Carved Kada Pair" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-light-surface/90 text-deep-brown flex items-center justify-center border border-antique-gold transition-colors duration-micro">
+                <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">favorite</span>
+              </button>
+            </div>
+            <div class="p-4 flex flex-col gap-1.5 flex-1 justify-between">
+              <div>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant">Bangles · 22KT Gold</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface mt-0.5">Surya Carved Kada Pair</h3>
+              </div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums pt-2">Indicative ₹3,40,000</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 13, 14 & 15: GIFTING, BRAND ASSURANCE & GOLD EXCHANGE -->
+    <section id="assurance" class="bg-light-surface-container-low py-section-sm lg:py-section-lg border-b border-light-outline-variant">
+      <div class="max-w-[1320px] mx-auto px-page-margin lg:px-page-margin-desktop flex flex-col gap-16">
+        <!-- Brand Assurance 6-Pillar Grid -->
+        <div class="flex flex-col gap-8">
+          <div class="max-w-2xl">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-deep-brown border-l-2 border-antique-gold pl-3">The Svarnam Standard</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface mt-2">
+              Built on Clarity, Weight Transparency &amp; Care
+            </h2>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div class="bg-light-surface border border-light-outline-variant rounded-sm p-6 flex flex-col gap-2">
+              <span class="material-symbols-outlined text-headline-md text-antique-gold" aria-hidden="true">verified</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Purity Documentation</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">Every creation specifies karatage, net metal weight, and stone weight clearly at checkout.</p>
+            </div>
+            <div class="bg-light-surface border border-light-outline-variant rounded-sm p-6 flex flex-col gap-2">
+              <span class="material-symbols-outlined text-headline-md text-antique-gold" aria-hidden="true">receipt_long</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Transparent Pricing</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-balance">Itemised breakdown of metal value, stone charges, making charges, and taxes.</p>
+            </div>
+            <div class="bg-light-surface border border-light-outline-variant rounded-sm p-6 flex flex-col gap-2">
+              <span class="material-symbols-outlined text-headline-md text-antique-gold" aria-hidden="true">currency_exchange</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Exchange &amp; Buyback</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">Structured upgrade and exchange policies evaluated transparently in front of you.</p>
+            </div>
+            <div class="bg-light-surface border border-light-outline-variant rounded-sm p-6 flex flex-col gap-2">
+              <span class="material-symbols-outlined text-headline-md text-antique-gold" aria-hidden="true">diamond</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Product Quality</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">Multi-stage clasp, prong, and finish inspections before a piece enters the salon.</p>
+            </div>
+            <div class="bg-light-surface border border-light-outline-variant rounded-sm p-6 flex flex-col gap-2">
+              <span class="material-symbols-outlined text-headline-md text-antique-gold" aria-hidden="true">spa</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Jewellery Care</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">Complimentary ultrasonic cleaning and annual prong checks at our salons.</p>
+            </div>
+            <div class="bg-light-surface border border-light-outline-variant rounded-sm p-6 flex flex-col gap-2">
+              <span class="material-symbols-outlined text-headline-md text-antique-gold" aria-hidden="true">support_agent</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Dedicated Assistance</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">Personal stylists available for sizing guidance, gifting, and bridal appointments.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Gold Exchange Interactive Preview & Gifting -->
+        <div id="gold-exchange" class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+          <div class="lg:col-span-7 bg-light-surface border border-light-outline-variant rounded-sm p-8 flex flex-col justify-between gap-6">
+            <div>
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-deep-brown border-l-2 border-antique-gold pl-3">Gold Exchange Programme</span>
+              <h3 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface mt-2">
+                Indicative Gold Exchange Estimator
+              </h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant mt-2">
+                Estimate the approximate value of your existing gold jewellery before visiting a showroom. Final valuation depends on physical purity testing.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 items-end">
+              <label class="flex flex-col gap-1.5">
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-on-surface">Weight (Grams)</span>
+                <input id="calc-grams" type="number" value="20" min="1" max="500" oninput="updateExchange()" class="w-full bg-light-surface text-light-on-surface border border-light-outline-variant rounded-sm px-4 py-2.5 font-body text-body-md tabular-nums focus:outline-none focus:border-antique-gold focus-visible:ring-2 focus-visible:ring-antique-gold">
+              </label>
+              <label class="flex flex-col gap-1.5">
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-on-surface">Purity</span>
+                <select id="calc-purity" onchange="updateExchange()" class="w-full bg-light-surface text-light-on-surface border border-light-outline-variant rounded-sm px-4 py-2.5 font-body text-body-md focus:outline-none focus:border-antique-gold focus-visible:ring-2 focus-visible:ring-antique-gold">
+                  <option value="0.916" selected>22KT (91.6%)</option>
+                  <option value="0.750">18KT (75.0%)</option>
+                  <option value="0.585">14KT (58.5%)</option>
+                </select>
+              </label>
+              <div class="bg-light-surface-container-low border border-antique-gold/50 rounded-sm px-4 py-2.5">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant block">Indicative Value</span>
+                <span id="calc-output" data-design-text-token="title-lg" class="font-title text-title-lg text-deep-heritage-green tabular-nums">₹1,37,400</span>
+              </div>
+            </div>
+          </div>
+
+          <div id="gifting" class="lg:col-span-5 bg-light-primary text-light-on-primary rounded-sm p-8 flex flex-col justify-between gap-6">
+            <div>
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-champagne-beige">Milestone Gifting</span>
+              <h3 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-pure-white mt-2">
+                Thoughtful Keepsakes in Signature Boxes
+              </h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-warm-ivory/85 mt-3">
+                Curated gifts for weddings, anniversaries, newborns, and festive blessings—presented in our forest-green silk-lined keepsake cases.
+              </p>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-3 py-1.5 rounded-sm border border-antique-gold/50 font-label text-label-sm uppercase text-warm-ivory">Under ₹25,000</span>
+              <span class="px-3 py-1.5 rounded-sm border border-antique-gold/50 font-label text-label-sm uppercase text-warm-ivory">Anniversary</span>
+              <span class="px-3 py-1.5 rounded-sm border border-antique-gold/50 font-label text-label-sm uppercase text-warm-ivory">Wedding Blessings</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 16, 17 & 18: EDITORIAL JOURNAL, FLAGSHIP SALON & CONCEPT EXPERIENCES -->
+    <section id="showroom" class="bg-light-surface py-section-sm lg:py-section-lg border-b border-light-outline-variant">
+      <div class="max-w-[1320px] mx-auto px-page-margin lg:px-page-margin-desktop flex flex-col gap-16">
+        <!-- Flagship Salon Experience -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-7 aspect-video overflow-hidden rounded-sm border border-light-outline-variant">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAc71845JVryOM3dbfZhPNzD3j-RvDe1jCkXiG8QqRx_WLkw-tpVDiGmKb0TEdX3gajNYP2zuDOhlFcRcBmmW4fEfOUKYMyb1eA6VgEGbaw4zJj_Yw0k2PxZkA0UsakZdURiUz0gAAopYFiEf3nJ8PMkcoDR2oj2iakPvxPXwdjGViabJE_edyejx3jcyoSymGgdsoefHJgDoCEfLrgR_rv_Zpo6A9ZI8eWQegJ2OvhpeLaCw6C8eaRabjT" alt="Svarnam flagship jewellery salon interior" class="w-full h-full object-cover">
+          </div>
+          <div class="lg:col-span-5 flex flex-col gap-5">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-deep-brown border-l-2 border-antique-gold pl-3">
+              Salon Experience · Concept Preview
+            </span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">
+              Visit Our Flagship Salon
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Experience unhurried, private consultations in sunlit viewing suites designed for families choosing bridal and heirloom pieces. (Showroom addresses and timings are illustrative concept placeholders.)
+            </p>
+            <div class="flex flex-wrap gap-4 pt-2">
+              <a href="#newsletter" class="inline-flex items-center justify-center bg-light-primary text-light-on-primary px-7 py-3 rounded-sm hover:bg-light-primary-container transition-colors duration-hover">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase">Find a Salon</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Editorial Journal & Concept Testimonials -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 pt-10 border-t border-light-outline-variant">
+          <div class="lg:col-span-7 flex flex-col gap-6">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-deep-brown border-l-2 border-antique-gold pl-3">The Svarnam Journal</span>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+              <article class="border-t border-light-outline-variant pt-4 flex flex-col gap-2">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant">Craftsmanship · 5 Min Read</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Understanding Polki, Kundan &amp; Jadau</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">A clear guide to how uncut diamonds are set in pure 24KT foil.</p>
+              </article>
+              <article class="border-t border-light-outline-variant pt-4 flex flex-col gap-2">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant">Bridal Guide · 4 Min Read</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Layering Heritage Necklaces with Silk</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Balancing choker proportions with rani haars across necklines.</p>
+              </article>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 bg-light-surface-container-low border border-light-outline-variant rounded-sm p-6 flex flex-col justify-between gap-4">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-deep-brown">
+              Client Experience · Illustrative Concept Placeholder
+            </span>
+            <blockquote data-design-text-token="headline-md" class="font-display text-headline-md text-light-on-surface italic">
+              “The weight breakdown and private bridal styling session made choosing our family heirloom effortless and transparent.”
+            </blockquote>
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-on-surface-variant">
+              — Concept Patron Story (Placeholder)
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 19: NEWSLETTER -->
+    <section id="newsletter" class="bg-light-surface-container-low py-section-sm lg:py-section-md">
+      <div class="max-w-[1320px] mx-auto px-page-margin lg:px-page-margin-desktop flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8">
+        <div class="max-w-lg">
+          <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-deep-brown border-l-2 border-antique-gold pl-3">Private Invitations</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface mt-2">
+            Receive New Lookbooks &amp; Atelier Notes
+          </h2>
+        </div>
+        <form onsubmit="event.preventDefault()" class="w-full max-w-md flex flex-col sm:flex-row gap-3">
+          <label class="sr-only" for="newsletter-email">Email address</label>
+          <input id="newsletter-email" type="email" placeholder="Enter your email address" class="flex-1 bg-light-surface text-light-on-surface placeholder:text-light-outline border border-light-outline-variant rounded-sm px-4 py-3 font-body text-body-md focus:outline-none focus:border-antique-gold focus-visible:ring-2 focus-visible:ring-antique-gold">
+          <button type="submit" class="bg-light-primary text-light-on-primary px-6 py-3 rounded-sm hover:bg-light-primary-container transition-colors duration-hover">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase">Subscribe</span>
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- SECTION 20: PREMIUM FOOTER -->
+  <footer class="bg-light-primary text-light-on-primary pt-16 pb-10">
+    <div class="max-w-[1320px] mx-auto px-page-margin lg:px-page-margin-desktop flex flex-col gap-12">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10">
+        <div class="lg:col-span-4 flex flex-col gap-4">
+          <span class="font-display text-headline-md tracking-widest uppercase text-pure-white">Svarnam</span>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-warm-ivory/80 max-w-xs">
+            A conceptual Indian fine jewellery house uniting traditional karigar heritage with contemporary luxury commerce.
+          </p>
+        </div>
+
+        <div class="lg:col-span-2 flex flex-col gap-3">
+          <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-champagne-beige">Jewellery</span>
+          <ul class="flex flex-col gap-2 font-body text-body-sm text-warm-ivory/80">
+            <li><a href="#categories" class="hover:text-pure-white">All Jewellery</a></li>
+            <li><a href="#metals" class="hover:text-pure-white">Gold &amp; Diamond</a></li>
+            <li><a href="#collections" class="hover:text-pure-white">Signature Collections</a></li>
+            <li><a href="#bridal" class="hover:text-pure-white">Bridal Trousseau</a></li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-3 flex flex-col gap-3">
+          <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-champagne-beige">The House</span>
+          <ul class="flex flex-col gap-2 font-body text-body-sm text-warm-ivory/80">
+            <li><a href="#heritage" class="hover:text-pure-white">Our Heritage (Concept)</a></li>
+            <li><a href="#heritage" class="hover:text-pure-white">Craftsmanship</a></li>
+            <li><a href="#assurance" class="hover:text-pure-white">Quality &amp; Transparency</a></li>
+            <li><a href="#gold-exchange" class="hover:text-pure-white">Gold Exchange</a></li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-3 flex flex-col gap-3">
+          <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-champagne-beige">Client Care</span>
+          <ul class="flex flex-col gap-2 font-body text-body-sm text-warm-ivory/80">
+            <li><a href="#showroom" class="hover:text-pure-white">Showroom Locator</a></li>
+            <li><a href="#assurance" class="hover:text-pure-white">Shipping &amp; Returns</a></li>
+            <li><a href="#assurance" class="hover:text-pure-white">Jewellery Care Guide</a></li>
+            <li><a href="#newsletter" class="hover:text-pure-white">Contact Concierge</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="border-t border-antique-gold/30 pt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-warm-ivory/70">
+          © 2026 Svarnam · Fictional Design Concept. All historical, store &amp; pricing figures are illustrative placeholders.
+        </span>
+        <div class="flex items-center gap-6 font-label text-label-sm uppercase text-warm-ivory/70">
+          <a href="#" class="hover:text-pure-white">Privacy Policy</a>
+          <a href="#" class="hover:text-pure-white">Terms</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Toggle Mega Menu
+    const megaTrigger = document.getElementById('mega-menu-trigger');
+    const megaPanel = document.getElementById('mega-menu-panel');
+    if (megaTrigger && megaPanel) {
+      megaTrigger.addEventListener('click', () => {
+        const isHidden = megaPanel.classList.contains('hidden');
+        megaPanel.classList.toggle('hidden', !isHidden);
+        megaTrigger.setAttribute('aria-expanded', String(isHidden));
+      });
+    }
+
+    // Wishlist Toggle
+    function toggleWishlist(btn) {
+      const icon = btn.querySelector('.material-symbols-outlined');
+      const countEl = document.getElementById('wishlist-count');
+      let count = parseInt(countEl.textContent || '0', 10);
+      const isFilled = icon.style.fontVariationSettings.includes('1');
+      if (isFilled) {
+        icon.style.fontVariationSettings = "'FILL' 0";
+        btn.classList.remove('text-deep-brown', 'border-antique-gold');
+        btn.classList.add('text-light-on-surface', 'border-light-outline-variant');
+        count = Math.max(0, count - 1);
+      } else {
+        icon.style.fontVariationSettings = "'FILL' 1";
+        btn.classList.add('text-deep-brown', 'border-antique-gold');
+        btn.classList.remove('text-light-on-surface', 'border-light-outline-variant');
+        count += 1;
+      }
+      countEl.textContent = String(count);
+    }
+
+    // Gold Exchange Estimator
+    function updateExchange() {
+      const grams = parseFloat(document.getElementById('calc-grams').value) || 0;
+      const purity = parseFloat(document.getElementById('calc-purity').value) || 0.916;
+      const refRate24k = 7500; // Illustrative reference rate per gram
+      const estimate = Math.round(grams * purity * refRate24k);
+      document.getElementById('calc-output').textContent = '₹' + estimate.toLocaleString('en-IN');
+    }
+    function openMobileDrawer() {
+      document.getElementById('mobile-drawer').classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeMobileDrawer() {
+      document.getElementById('mobile-drawer').classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+  </script>
+
+  <!-- MOBILE NAVIGATION DRAWER -->
+  <div id="mobile-drawer" class="hidden fixed inset-0 z-50 bg-charcoal/60" role="dialog" aria-modal="true" aria-label="Mobile Navigation">
+    <div class="w-80 max-w-[85vw] h-full bg-light-surface text-light-on-surface flex flex-col justify-between p-6 overflow-y-auto">
+      <div class="flex flex-col gap-6">
+        <div class="flex items-center justify-between border-b border-light-outline-variant pb-4">
+          <span class="font-display text-title-lg tracking-widest uppercase">Svarnam</span>
+          <button type="button" onclick="closeMobileDrawer()" aria-label="Close navigation menu" class="w-10 h-10 flex items-center justify-center text-light-on-surface">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">close</span>
+          </button>
+        </div>
+        <nav class="flex flex-col gap-1 font-body text-body-lg">
+          <a href="Homepage.html" class="py-3 border-b border-light-outline-variant text-deep-heritage-green font-semibold">Home</a>
+          <a href="../all-jewellery/AllJewellery.html" class="py-3 border-b border-light-outline-variant">All Jewellery</a>
+          <a href="../all-jewellery/AllJewellery.html" class="py-3 border-b border-light-outline-variant">Gold</a>
+          <a href="../all-jewellery/AllJewellery.html" class="py-3 border-b border-light-outline-variant">Diamond</a>
+          <a href="#collections" onclick="closeMobileDrawer()" class="py-3 border-b border-light-outline-variant">Collections</a>
+          <a href="#bridal" onclick="closeMobileDrawer()" class="py-3 border-b border-light-outline-variant">Wedding &amp; Bridal</a>
+          <a href="#heritage" onclick="closeMobileDrawer()" class="py-3 border-b border-light-outline-variant">Our Heritage</a>
+          <a href="#showroom" onclick="closeMobileDrawer()" class="py-3 border-b border-light-outline-variant">Salon &amp; Contact</a>
+        </nav>
+      </div>
+      <div class="pt-6 border-t border-light-outline-variant">
+        <a href="../shopping-bag/ShoppingBag.html" class="w-full inline-flex items-center justify-center bg-light-primary text-light-on-primary py-3.5 rounded-sm font-label text-label-lg uppercase">
+          View Shopping Bag
+        </a>
+      </div>
+    </div>
+  </div>
+
+
+</body></html>

@@ -1,0 +1,226 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping Bag (Mobile) — Svarnam Fine Jewellery</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-heritage-green': '#142A26',
+        'antique-gold': '#B3945B',
+        'warm-ivory': '#F4EFE4',
+        'charcoal': '#302B25',
+        'pure-white': '#FFFFFF',
+        'muted-sage': '#A5AA98',
+        'champagne-beige': '#D8C8AA',
+        'soft-taupe': '#B5A99A',
+        'warm-grey': '#89847B',
+        'deep-brown': '#49382E',
+        'success': '#52765C',
+        'error': '#A7443D',
+        'warning': '#AD8445',
+        'info': '#526B83',
+        'light-primary': '#142A26',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1F3430',
+        'light-on-primary-container': '#F4EFE4',
+        'light-secondary': '#F4EFE4',
+        'light-on-secondary': '#302B25',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#302B25',
+        'light-surface-container-low': '#F4EFE4',
+        'light-surface-container': '#EDE6D8',
+        'light-surface-container-high': '#D8C8AA',
+        'light-on-surface-variant': '#5C564F',
+        'light-outline': '#89847B',
+        'light-outline-variant': '#D8C8AA',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-md': '80px',
+        'section-lg': '112px',
+        'page-margin': '20px',
+        'page-margin-desktop': '64px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Cormorant Garamond"', 'sans-serif'],
+        'body': ['"Manrope"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['72px', { lineHeight: '78px', letterSpacing: '-1px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-md': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-md-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '1.2px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '1px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.8px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'micro': '180ms',
+        'hover': '300ms',
+        'section-reveal': '600ms',
+        'editorial': '800ms',
+      },
+      transitionDelay: {
+        'micro': '0ms',
+        'hover': '0ms',
+        'section-reveal': '0ms',
+        'editorial': '0ms',
+      },
+      transitionTimingFunction: {
+        'micro': 'ease-out',
+        'hover': 'cubic-bezier(0.25, 0.1, 0.25, 1)',
+        'section-reveal': 'cubic-bezier(0.2, 0, 0, 1)',
+        'editorial': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="min-h-[884px] bg-light-surface text-light-on-surface font-body antialiased pb-24" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+  <!-- MOBILE HEADER -->
+  <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+    <div class="px-page-margin h-16 flex items-center justify-between gap-2">
+      <a href="../all-jewellery-mobile/AllJewelleryMobile.html" aria-label="Continue shopping" class="w-11 h-11 flex items-center justify-center text-light-on-surface -ml-2">
+        <span class="material-symbols-outlined text-body-lg" aria-hidden="true">arrow_back</span>
+      </a>
+      <span class="font-display text-title-lg tracking-widest uppercase text-light-on-surface">Svarnam</span>
+      <a href="../all-jewellery-mobile/AllJewelleryMobile.html" class="font-label text-label-sm uppercase text-deep-brown">Shop</a>
+    </div>
+  </header>
+
+  <main class="px-page-margin py-6 flex flex-col gap-6">
+    <div class="border-b border-light-outline-variant pb-4 flex items-end justify-between">
+      <div>
+        <span class="font-label text-label-sm uppercase text-deep-brown">Your Selection</span>
+        <h1 data-design-text-token="display-md-mobile" class="font-display text-display-md-mobile text-light-on-surface">Shopping Bag</h1>
+      </div>
+      <button type="button" onclick="toggleEmpty()" class="font-label text-label-sm uppercase text-light-on-surface-variant underline">Empty State</button>
+    </div>
+
+    <!-- BAG CONTENT -->
+    <div id="bag-filled" class="flex flex-col gap-6">
+      <article class="flex gap-4 bg-light-surface border border-light-outline-variant rounded-sm p-4">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAE8PD2a8Gxu-tmNjBLftyGp8NoGlDhO1WHTEtAmIKaEdtBDydqeqapaMIXaYzruL55zeC9qx6EaZdhzOcFcqB5COdwlmrv7l9CUrfSj-3E4Z_U5SA8y3saQFD-7VJyG00EmJL2nr7XO6OCp7he9aBno-FWaB6SV1GamqRMW1Pk0E2km0JlLsYBlgrF-e0J-r4I5DKuhf5PykT4AFaEoBNYqzY4aSs-v5MtZrG0EmH3j4bQX2fbwQ" alt="Kaveri Nakshi Haar" class="w-24 aspect-[3/4] object-cover rounded-sm shrink-0">
+        <div class="flex-1 flex flex-col justify-between gap-2">
+          <div>
+            <span class="font-label text-label-sm uppercase text-light-on-surface-variant">22KT Yellow Gold</span>
+            <h2 class="font-title text-title-md text-light-on-surface">Kaveri Nakshi Haar</h2>
+            <span id="mb-price" class="font-body text-body-sm text-light-on-surface tabular-nums block mt-1">₹2,85,000</span>
+          </div>
+          <div class="flex items-center justify-between pt-2">
+            <div class="inline-flex items-center border border-light-outline-variant rounded-sm">
+              <button type="button" onclick="stepBag(-1)" aria-label="Decrease" class="w-8 h-8 flex items-center justify-center">-</button>
+              <span id="mb-qty" class="w-8 text-center text-body-sm tabular-nums">1</span>
+              <button type="button" onclick="stepBag(1)" aria-label="Increase" class="w-8 h-8 flex items-center justify-center">+</button>
+            </div>
+            <button type="button" onclick="toggleEmpty()" class="font-label text-label-sm uppercase text-error">Remove</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- ORDER SUMMARY -->
+      <div class="bg-light-surface-container-low border border-light-outline-variant rounded-sm p-5 flex flex-col gap-3 text-body-sm tabular-nums">
+        <h2 class="font-headline text-headline-md text-light-on-surface border-b border-light-outline-variant pb-3">Order Summary</h2>
+        <div class="flex justify-between text-light-on-surface-variant"><span>Subtotal</span><span id="mb-sub">₹2,85,000</span></div>
+        <div class="flex justify-between text-light-on-surface-variant"><span>Insured Delivery</span><span class="text-deep-heritage-green font-semibold">Complimentary</span></div>
+        <div class="border-t border-light-outline-variant pt-3 flex justify-between font-semibold text-light-on-surface">
+          <span>Indicative Total</span><span id="mb-tot">₹2,85,000</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- EMPTY BAG STATE -->
+    <div id="bag-empty" class="hidden py-12 flex flex-col items-center text-center gap-4">
+      <span class="material-symbols-outlined text-display-md-mobile text-antique-gold" aria-hidden="true">shopping_bag</span>
+      <h2 class="font-headline text-headline-lg-mobile text-light-on-surface">Your Shopping Bag Is Empty</h2>
+      <p class="font-body text-body-sm text-light-on-surface-variant max-w-xs">
+        Explore handcrafted 22KT heritage gold and contemporary diamond creations.
+      </p>
+      <a href="../all-jewellery-mobile/AllJewelleryMobile.html" class="w-full max-w-xs bg-light-primary text-light-on-primary py-3.5 rounded-sm font-label text-label-lg uppercase">
+        Explore Jewellery
+      </a>
+    </div>
+  </main>
+
+  <!-- STICKY BOTTOM CHECKOUT BAR -->
+  <div id="sticky-checkout" class="fixed bottom-0 inset-x-0 z-40 bg-light-surface border-t border-light-outline-variant px-page-margin py-3 flex items-center justify-between gap-4">
+    <div>
+      <span class="font-label text-label-sm uppercase text-light-on-surface-variant block">Total</span>
+      <span id="mb-bar-tot" class="font-title text-title-lg text-light-on-surface tabular-nums">₹2,85,000</span>
+    </div>
+    <a href="../checkout-mobile/CheckoutMobile.html" class="flex-1 bg-light-primary text-light-on-primary py-3.5 rounded-sm text-center font-label text-label-lg uppercase">
+      Proceed to Checkout
+    </a>
+  </div>
+
+  <script>
+    let q = 1;
+    function stepBag(d) {
+      q = Math.max(1, q + d);
+      const t = '₹' + (285000 * q).toLocaleString('en-IN');
+      document.getElementById('mb-qty').textContent = String(q);
+      document.getElementById('mb-price').textContent = t;
+      document.getElementById('mb-sub').textContent = t;
+      document.getElementById('mb-tot').textContent = t;
+      document.getElementById('mb-bar-tot').textContent = t;
+    }
+    function toggleEmpty() {
+      const f = document.getElementById('bag-filled');
+      const e = document.getElementById('bag-empty');
+      const s = document.getElementById('sticky-checkout');
+      const isEmpty = e.classList.contains('hidden');
+      f.classList.toggle('hidden', isEmpty);
+      e.classList.toggle('hidden', !isEmpty);
+      s.classList.toggle('hidden', isEmpty);
+    }
+  </script>
+
+
+</body></html>

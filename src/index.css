@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+@theme {
+  --color-heritage-green: #142A26;
+  --color-heritage-green-deep: #1F3430;
+  --color-antique-gold: #B3945B;
+  --color-antique-gold-dark: #9B7D46;
+  --color-warm-ivory: #F4EFE4;
+  --color-warm-ivory-deep: #EDE6D8;
+  --color-champagne: #D8C8AA;
+  --color-charcoal: #302B25;
+  --color-charcoal-muted: #5C564F;
+  --color-deep-brown: #49382E;
+  --color-warm-grey: #89847B;
+  --color-soft-taupe: #B5A99A;
+  --color-muted-sage: #A5AA98;
+  --color-semantic-success: #52765C;
+  --color-semantic-error: #A7443D;
+  --color-semantic-warning: #AD8445;
+  --color-semantic-info: #526B83;
+
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Manrope", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: var(--color-charcoal);
+    background-color: #ffffff;
+    scroll-behavior: smooth;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-serif);
+  }
+
+  button,
+  a,
+  select,
+  input,
+  textarea {
+    &:focus-visible {
+      outline: 2px solid var(--color-antique-gold);
+      outline-offset: 2px;
+    }
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom subtle scrollbars for horizontal carousels */
+.scrollbar-thin {
+  scrollbar-width: thin;
+  scrollbar-color: #D8C8AA transparent;
+}
+
+.scrollbar-thin::-webkit-scrollbar {
+  height: 5px;
+  width: 5px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background-color: #D8C8AA;
+  border-radius: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
