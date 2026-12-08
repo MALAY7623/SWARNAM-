@@ -95,8 +95,31 @@ function readStoredWishlist(): string[] {
   }
 }
 
+const RAW_BASE = import.meta.env.BASE_URL || '/';
+const BASE_PREFIX = RAW_BASE === '/' ? '' : RAW_BASE.replace(/\/+$/, '');
+
+function normalizeAppRoute(rawPathname: string): string {
+  let path = rawPathname || '/';
+  if (BASE_PREFIX && path.startsWith(BASE_PREFIX)) {
+    path = path.slice(BASE_PREFIX.length) || '/';
+  }
+  if (path === '/index.html') return '/';
+  if (path.length > 1 && path.endsWith('/')) {
+    path = path.replace(/\/+$/, '');
+  }
+  return path.startsWith('/') ? path : `/${path}`;
+}
+
+function toBrowserUrl(route: string): string {
+  const clean = normalizeAppRoute(route);
+  if (!BASE_PREFIX) return clean;
+  return clean === '/' ? `${BASE_PREFIX}/` : `${BASE_PREFIX}${clean}`;
+}
+
 export function StoreProvider({ children }: { children: React.ReactNode }) {
-  const [pathname, setPathname] = useState<string>(() => window.location.pathname || '/');
+  const [pathname, setPathname] = useState<string>(() =>
+    normalizeAppRoute(window.location.pathname),
+  );
   const [catalogueFilters, setCatalogueFilters] = useState<CatalogueFilters>(DEFAULT_FILTERS);
   const [cart, setCart] = useState<CartItem[]>(() => readStoredCart());
   const [wishlist, setWishlist] = useState<string[]>(() => readStoredWishlist());
@@ -126,7 +149,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
 
   useEffect(() => {
     const onPopState = () => {
-      setPathname(window.location.pathname || '/');
+      setPathname(normalizeAppRoute(window.location.pathname));
       window.scrollTo({ top: 0, behavior: 'auto' });
     };
     window.addEventListener('popstate', onPopState);
@@ -144,13 +167,15 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
   }, []);
 
   const navigate = useCallback((to: string, presetFilters?: CatalogueFilters) => {
+    const normalized = normalizeAppRoute(to);
     if (presetFilters) {
       setCatalogueFilters({ ...DEFAULT_FILTERS, ...presetFilters });
     }
-    if (to !== window.location.pathname) {
-      window.history.pushState({}, '', to);
+    const targetUrl = toBrowserUrl(normalized);
+    if (targetUrl !== window.location.pathname) {
+      window.history.pushState({}, '', targetUrl);
     }
-    setPathname(to);
+    setPathname(normalized);
     setSearchOpen(false);
     setWishlistOpen(false);
     window.scrollTo({ top: 0, behavior: 'auto' });

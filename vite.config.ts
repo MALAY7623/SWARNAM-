@@ -6,6 +6,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    base: process.env.VITE_BASE_PATH || '/',
     plugins: [
       react(),
       tailwindcss(),
@@ -24,6 +25,11 @@ export default defineConfig(() => {
           const distAssets = path.resolve(distDir, 'src/assets');
           if (fs.existsSync(distDir) && fs.existsSync(srcAssets)) {
             fs.cpSync(srcAssets, distAssets, {recursive: true, force: true});
+          }
+          // Keep production deploys (Netlify, Hostinger, Vercel) clean by omitting raw design reference attachments
+          const unusedRefDir = path.resolve(distDir, 'assets/aistudio');
+          if (fs.existsSync(unusedRefDir)) {
+            fs.rmSync(unusedRefDir, {recursive: true, force: true});
           }
         },
       },

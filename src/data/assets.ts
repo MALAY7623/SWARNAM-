@@ -1,21 +1,28 @@
 // Verified local high-resolution photography assets for Svarnam Fine Jewellery.
+const BASE_URL =
+  (typeof import.meta !== 'undefined' &&
+    (import.meta as ImportMeta & { env?: { BASE_URL?: string } }).env?.BASE_URL) ||
+  '/';
+const assetUrl = (relativePath: string) =>
+  `${BASE_URL.endsWith('/') ? BASE_URL : `${BASE_URL}/`}${relativePath.replace(/^\/+/, '')}`;
+
 const IMG = {
-  heroPolki: '/src/assets/images/hero_polki_editorial_1796331104292.jpg',
-  kaveriHaar: '/src/assets/images/kaveri_nakshi_haar_1796331106651.jpg',
-  zaveriJhumkas: '/src/assets/images/zaveri_emerald_jhumkas_1796331108366.jpg',
-  noorRing: '/src/assets/images/noor_solitaire_ring_1796331109898.jpg',
-  suryaKada: '/src/assets/images/surya_carved_kada_pair_1796331108917.jpg',
-  aanyaMangalsutra: '/src/assets/images/aanya_mangalsutra_1796331114208.jpg',
-  ruhaniBracelet: '/src/assets/images/ruhani_line_bracelet_1796331367402.jpg',
-  virasatSuite: '/src/assets/images/virasat_polki_suite_1796331370688.jpg',
-  rajwadaHaar: '/src/assets/images/rajwada_rani_haar_1796331368755.jpg',
-  karigarAtelier: '/src/assets/images/karigar_atelier_craft_1796331369644.jpg',
-  bridalPortrait: '/src/assets/images/bridal_salon_portrait_1796331369469.jpg',
-  flagshipSalon: '/src/assets/images/flagship_salon_interior_1796331379394.jpg',
-  brandStillLife: '/src/assets/images/brand_intro_still_life_1796331506253.jpg',
-  macroMeenakari: '/src/assets/images/macro_reverse_meenakari_1796331505941.jpg',
-  macroKundan: '/src/assets/images/macro_kundan_filigree_1796331506421.jpg',
-  svarnamWoman: '/src/assets/images/svarnam_woman_editorial_1796331509265.jpg',
+  heroPolki: assetUrl('src/assets/images/hero_polki_editorial_1796331104292.jpg'),
+  kaveriHaar: assetUrl('src/assets/images/kaveri_nakshi_haar_1796331106651.jpg'),
+  zaveriJhumkas: assetUrl('src/assets/images/zaveri_emerald_jhumkas_1796331108366.jpg'),
+  noorRing: assetUrl('src/assets/images/noor_solitaire_ring_1796331109898.jpg'),
+  suryaKada: assetUrl('src/assets/images/surya_carved_kada_pair_1796331108917.jpg'),
+  aanyaMangalsutra: assetUrl('src/assets/images/aanya_mangalsutra_1796331114208.jpg'),
+  ruhaniBracelet: assetUrl('src/assets/images/ruhani_line_bracelet_1796331367402.jpg'),
+  virasatSuite: assetUrl('src/assets/images/virasat_polki_suite_1796331370688.jpg'),
+  rajwadaHaar: assetUrl('src/assets/images/rajwada_rani_haar_1796331368755.jpg'),
+  karigarAtelier: assetUrl('src/assets/images/karigar_atelier_craft_1796331369644.jpg'),
+  bridalPortrait: assetUrl('src/assets/images/bridal_salon_portrait_1796331369469.jpg'),
+  flagshipSalon: assetUrl('src/assets/images/flagship_salon_interior_1796331379394.jpg'),
+  brandStillLife: assetUrl('src/assets/images/brand_intro_still_life_1796331506253.jpg'),
+  macroMeenakari: assetUrl('src/assets/images/macro_reverse_meenakari_1796331505941.jpg'),
+  macroKundan: assetUrl('src/assets/images/macro_kundan_filigree_1796331506421.jpg'),
+  svarnamWoman: assetUrl('src/assets/images/svarnam_woman_editorial_1796331509265.jpg'),
 } as const;
 
 export interface GalleryAngleAsset {
